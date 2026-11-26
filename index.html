@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MULTIMODAL AI — Beyond One Sense. Towards Unified Intelligence.</title>
+<meta name="description" content="An interactive guide to multimodal AI: how machines understand and generate text, image, audio and video together.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav glass">
+  <a class="logo" href="#top">MULTIMODAL<b>AI</b></a>
+  <nav aria-label="Main">
+    <a href="#modalities">Modalities</a><a href="#pipeline">How it works</a><a href="#lab">Fusion Lab</a><a href="#uses">Applications</a><a href="#future">Future</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="tag">University project · Artificial Intelligence</p>
+    <h1 class="glitch" data-text="MULTIMODAL AI">MULTIMODAL AI</h1>
+    <h2>Text. Image. Audio. Video.<br>One Unified Intelligence.</h2>
+    <p class="lead">Explore the future of Artificial Intelligence, where machines can understand and generate information across multiple modalities, creating richer, smarter, and more human-like interactions.</p>
+    <div class="cta">
+      <a class="btn primary" href="#lab">Try the Fusion Lab</a>
+      <a class="btn ghost" href="#modalities">Start learning</a>
+    </div>
+    <p class="slogan">Beyond One Sense. Towards Unified Intelligence.</p>
+  </div>
+  <div class="brain-wrap">
+    <canvas id="brain" aria-label="Animated 3D neural network brain"></canvas>
+    <span class="float f-text glass">“Describe this scene”</span>
+    <span class="float f-img glass"><i class="px"></i> image</span>
+    <span class="float f-aud glass"><i class="wave"><u></u><u></u><u></u><u></u><u></u></i> audio</span>
+    <span class="float f-vid glass">▶ video</span>
+  </div>
+</section>
+
+<section id="modalities" class="sec">
+  <h2 class="title">Four senses, one model</h2>
+  <p class="sub">A modality is a type of data. Humans combine sight, sound and language effortlessly. Multimodal AI learns to do the same.</p>
+  <div class="grid4">
+    <article class="card glass" style="--c:#38bdf8"><div class="ico">Aa</div><h3>Text</h3><p>Words are split into tokens and turned into vectors that capture meaning and context.</p><small>Example: chat, translation, code</small></article>
+    <article class="card glass" style="--c:#a78bfa"><div class="ico">◩</div><h3>Image</h3><p>Pictures are cut into patches. A vision encoder turns each patch into numbers the model can reason over.</p><small>Example: captioning, diagnosis, OCR</small></article>
+    <article class="card glass" style="--c:#22d3ee"><div class="ico">∿</div><h3>Audio</h3><p>Sound becomes a spectrogram, a picture of frequencies over time, then is encoded as a sequence.</p><small>Example: speech recognition, music</small></article>
+    <article class="card glass" style="--c:#818cf8"><div class="ico">▶</div><h3>Video</h3><p>Video is images plus time. Models track motion and events across frames, often with the soundtrack.</p><small>Example: summaries, search, generation</small></article>
+  </div>
+</section>
+
+<section id="pipeline" class="sec">
+  <h2 class="title">From raw data to shared meaning</h2>
+  <p class="sub">Select a stage to see what happens inside a multimodal model.</p>
+  <div class="pipe glass">
+    <div class="steps" role="tablist">
+      <button role="tab" class="on" data-i="0">Input</button>
+      <button role="tab" data-i="1">Encode</button>
+      <button role="tab" data-i="2">Align</button>
+      <button role="tab" data-i="3">Fuse</button>
+      <button role="tab" data-i="4">Generate</button>
+    </div>
+    <div class="step-body" id="stepBody" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="lab" class="sec">
+  <h2 class="title">Fusion Lab</h2>
+  <p class="sub">Switch modalities on and off. Watch how the model's understanding of one scene improves as it receives more senses.</p>
+  <div class="lab glass">
+    <div class="toggles">
+      <label><input type="checkbox" data-m="text" checked><span>Text</span></label>
+      <label><input type="checkbox" data-m="image"><span>Image</span></label>
+      <label><input type="checkbox" data-m="audio"><span>Audio</span></label>
+      <label><input type="checkbox" data-m="video"><span>Video</span></label>
+    </div>
+    <div class="lab-out">
+      <div class="meter"><div id="bar"></div></div>
+      <p class="pct">Understanding confidence: <b id="pct">25%</b></p>
+      <p id="labText" class="lab-text"></p>
+    </div>
+  </div>
+</section>
+
+<section id="uses" class="sec">
+  <h2 class="title">Where it is already at work</h2>
+  <div class="grid3">
+    <article class="card glass" style="--c:#38bdf8"><h3>Healthcare</h3><p>Combines scans, doctor's notes and patient speech to support earlier, more accurate diagnosis.</p></article>
+    <article class="card glass" style="--c:#a78bfa"><h3>Education</h3><p>Tutors that read a diagram, hear a question and answer with an explanation and a drawing.</p></article>
+    <article class="card glass" style="--c:#22d3ee"><h3>Accessibility</h3><p>Describes images aloud for blind users and captions speech in real time for deaf users.</p></article>
+    <article class="card glass" style="--c:#818cf8"><h3>Robotics &amp; cars</h3><p>Cameras, lidar, sound and instructions fused so machines act safely in the real world.</p></article>
+    <article class="card glass" style="--c:#38bdf8"><h3>Creative media</h3><p>Turn a sentence into an image, a song or a short film. Edit video by describing the change.</p></article>
+    <article class="card glass" style="--c:#a78bfa"><h3>Search</h3><p>Find a moment in a video by describing it, or search with a photo plus a question.</p></article>
+  </div>
+</section>
+
+<section id="future" class="sec">
+  <h2 class="title">Challenges and the road ahead</h2>
+  <div class="cols">
+    <div class="glass pad"><h3>Open challenges</h3>
+      <ul><li>Aligning very different data types into one space</li><li>Huge compute and data requirements</li><li>Hallucinations, where output sounds right but is false</li><li>Bias, privacy and deepfake misuse</li></ul></div>
+    <div class="glass pad"><h3>What comes next</h3>
+      <ul><li>Real-time, always-on assistants that see and hear</li><li>Smaller models that run on phones and glasses</li><li>Grounded reasoning across long videos and documents</li><li>Stronger safety, watermarking and transparency</li></ul></div>
+  </div>
+  <blockquote class="glass pad quote">The goal is not to add senses to AI one by one, but to give it one shared understanding of the world.</blockquote>
+</section>
+</main>
+
+<footer><p><b>MULTIMODAL AI</b> · Beyond One Sense. Towards Unified Intelligence.</p><p>Built as a university assignment on Text, Image, Audio and Video AI.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
